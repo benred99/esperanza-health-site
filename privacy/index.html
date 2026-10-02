@@ -21,12 +21,12 @@
   </nav>
   <main class="legal-page">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: March 26, 2026</p>
+    <p class="last-updated">Last updated: October 2, 2026</p>
     <h2>Overview</h2>
     <p>Esperanza Health ("the App") is built by Esperanza Health ("we," "us," or "our"). We take your privacy seriously. This policy explains what data the App collects, how it is stored, and your rights regarding that data.</p>
-    <p>The short version: <strong>your data stays on your device and in your personal iCloud account. We never see it, collect it, or share it.</strong></p>
+    <p>The short version: <strong>your data stays on your device and in your personal iCloud account. We never see it, collect it, or share it.</strong> If you choose to share a patient's record with family through Care Circle, Apple's iCloud delivers it only to the people you invite.</p>
     <h2>Data Storage</h2>
-    <p>All data you enter into Esperanza Health — including patient profiles, medications, appointments, vitals, documents, voice recordings, care team information, and emergency card details — is stored locally on your device using Apple's SwiftData framework.</p>
+    <p>All data you enter into Esperanza Health — including patient profiles, medications, appointments, vitals, documents, voice recordings, care team information, and emergency card details — is stored locally on your device using Apple's Core Data framework.</p>
     <p>Your data automatically syncs to your personal iCloud account via Apple's CloudKit. This sync is managed entirely by Apple and is subject to Apple's privacy policy.</p>
     <h2>Data We Collect</h2>
     <p><strong>We do not collect any personal data.</strong> Specifically:</p>
@@ -43,10 +43,22 @@
     <p>The App allows you to record voice memos related to healthcare visits and conversations. All voice recordings are stored locally on your device. AI transcription is performed entirely on-device using Apple's built-in speech recognition framework.</p>
     <p><strong>No audio data is sent to external servers, and no third-party AI services are used.</strong></p>
     <h2>Third-Party Services</h2>
-    <p>Esperanza Health does not integrate with any third-party analytics, advertising, or data collection services. The only external service involved is Apple's iCloud (CloudKit), which syncs your data automatically when signed into your Apple ID.</p>
-    <h2>Data Sharing</h2>
+    <p>Esperanza Health does not integrate with any third-party analytics, advertising, or data collection services. The only external service involved is Apple's iCloud (CloudKit), which syncs your data automatically when signed into your Apple ID and, if you use Care Circle, shares a patient's record with the people you invite.</p>
+    <h2>Care Circle (Sharing a Patient's Record)</h2>
+<p>Care Circle lets you share one patient's record with family members or other caregivers you choose. Sharing is always started by you and is off until you invite someone.</p>
+<ul>
+<li><strong>Who can see it.</strong> You invite each person by the email address of their Apple ID. Only the people you invite can open the record; a forwarded link does not work for anyone else. To find the person, the address you type is sent to Apple's iCloud, not to us.</li>
+<li><strong>What they see.</strong> Everyone you invite sees the whole record of that patient, including medications, appointments, vitals, documents, insurance, and emergency contacts. Voice recordings stay on the device that made them and are not shared.</li>
+<li><strong>What they can do.</strong> You choose a role for each person: a Caregiver can add and edit; a Viewer can only look. You can change a role or remove a person at any time.</li>
+<li><strong>Where it is stored.</strong> The shared record stays in your iCloud account. Apple's iCloud sharing keeps a copy on each invited person's device so it works offline. The record never passes through our servers, because we have none.</li>
+<li><strong>Who did what.</strong> Each change is shown in the patient's Activity list with the name of the person who made it, taken from their iCloud name or the name they set in the App, so everyone in the Care Circle can see who added or changed something.</li>
+<li><strong>Ending sharing.</strong> If you stop sharing, the record is removed from everyone else's devices and stays on yours. If someone leaves, the record is removed from their device and nothing is deleted for anyone else. If you delete a shared patient, or use "Delete All Data", the record is removed for everyone in the Care Circle.</li>
+</ul>
+<p>The App keeps the names and Apple ID email addresses of the people in a patient's Care Circle on your device so it can label activity. They are removed when the patient is deleted from your device.</p>
+<h2>Data Sharing</h2>
     <p>We do not share, sell, rent, or trade your data with any third parties. Since we never have access to your data in the first place, there is nothing for us to share.</p>
-    <p>The App does allow you to export certain information (such as emergency cards as PDFs) for your own use. Any sharing of exported data is initiated and controlled entirely by you.</p>
+    <p>The only ways your data leaves your iCloud account are the ones you choose: Care Circle, described above, and exports.</p>
+<p>The App does allow you to export certain information (such as emergency cards as PDFs) for your own use. Any sharing of exported data is initiated and controlled entirely by you.</p>
     <h2>Data Retention and Deletion</h2>
     <p>Since all data is stored on your device and your iCloud account, you have full control over it at all times. You can delete individual records within the App, or delete all data using the "Delete All Data" option in Settings.</p>
     <p>Uninstalling the App removes all locally stored data. To remove iCloud data, you can manage this through your device's iCloud storage settings.</p>
