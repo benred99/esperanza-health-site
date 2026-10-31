@@ -21,10 +21,10 @@
   </nav>
   <main class="legal-page">
     <h1>Privacy Policy</h1>
-    <p class="last-updated">Last updated: October 12, 2026</p>
+    <p class="last-updated">Last updated: October 31, 2026</p>
     <h2>Overview</h2>
     <p>Esperanza Health ("the App") is built by Esperanza Health ("we," "us," or "our"). We take your privacy seriously. This policy explains what data the App collects, how it is stored, and your rights regarding that data.</p>
-    <p>The short version: <strong>your data stays on your device and in your personal iCloud account. We never see it, collect it, or share it.</strong> If you choose to share a patient's record with family through Care Circle, Apple's iCloud delivers it only to the people you invite.</p>
+    <p>The short version: <strong>your data stays on your device and in your personal iCloud account. We never see it, collect it, or share it.</strong> If you choose to share a patient's record with family through Care Circle, Apple's iCloud delivers it only to the people you invite. If you transcribe a recording, Apple may process its audio to turn it into text.</p>
     <h2>Data Storage</h2>
     <p>All data you enter into Esperanza Health — including patient profiles, medications, appointments, vitals, documents, voice recordings, care team information, and emergency card details — is stored locally on your device using Apple's Core Data framework.</p>
     <p>Your data automatically syncs to your personal iCloud account via Apple's CloudKit. This sync is managed entirely by Apple and is subject to Apple's privacy policy.</p>
@@ -40,16 +40,26 @@
       <li>We do not collect device identifiers</li>
       <li>We have no user accounts or login systems</li>
     </ul>
-    <h2>Voice Recordings and AI Transcription</h2>
-    <p>The App allows you to record voice memos related to healthcare visits and conversations. All voice recordings are stored locally on your device. AI transcription is performed entirely on-device using Apple's built-in speech recognition framework.</p>
-    <p><strong>No audio data is sent to external servers, and no third-party AI services are used.</strong></p>
+    <h2>Voice Recordings and Transcription</h2>
+    <p>The App allows you to record healthcare visits and conversations. The audio of a recording is stored only on the device that recorded it. It is not synced to iCloud and is not shared with your Care Circle.</p>
+    <p>When you choose to transcribe a recording, the App uses Apple's speech recognition, in English or Spanish. <strong>Apple may send the audio to its servers to turn it into text.</strong> This is handled by Apple under Apple's privacy policy. The audio is never sent to us or to any other company.</p>
+    <p>A recording's title, transcript, and bookmarks are saved with the patient's record. They sync to your iCloud account and are shared with everyone in that patient's Care Circle.</p>
+    <p>Highlights and Suggestions drawn from a transcript are made on your device by matching words in the text. They may be wrong; check them against the recording.</p>
+    <h2>Apple Health</h2>
+    <p>Apple Health is optional. On each iPhone, you can mark one patient, in that patient's Profile, as the person whose Apple Health data is on that iPhone. That setting stays on that iPhone and is not synced. Only that patient is affected:</p>
+    <ul>
+      <li><strong>What is read.</strong> When you tap Sync Health on that patient, the App reads heart rate, blood pressure, body temperature, oxygen saturation, blood glucose, weight, respiratory rate, and height from Apple Health on that iPhone, and saves them as that patient's vitals. Like any vital, they sync to your iCloud account and are shared with that patient's Care Circle.</li>
+      <li><strong>What is written.</strong> Vitals you log for that patient on that iPhone are also saved to Apple Health there, and are changed or removed there when you edit or delete them in the App.</li>
+      <li><strong>Everyone else.</strong> No other patient is read from or written to Apple Health, and an iPhone with no patient marked never uses it.</li>
+    </ul>
+    <p>Data in Apple Health is stored by Apple and is subject to Apple's privacy policy. We never see it, and it is never used for advertising. You can turn off the App's access at any time in the Health app or in iPhone Settings.</p>
     <h2>Third-Party Services</h2>
-    <p>Esperanza Health does not integrate with any third-party analytics, advertising, or data collection services. The only external service involved is Apple's iCloud (CloudKit), which syncs your data automatically when signed into your Apple ID and, if you use Care Circle, shares a patient's record with the people you invite.</p>
+    <p>Esperanza Health does not integrate with any third-party analytics, advertising, or data collection services. The only external services involved are Apple's: iCloud (CloudKit), which syncs your data automatically when signed into your Apple ID and, if you use Care Circle, shares a patient's record with the people you invite; and, when you transcribe a recording, Apple's speech recognition, which may process the audio on Apple's servers.</p>
     <h2>Care Circle (Sharing a Patient's Record)</h2>
 <p>Care Circle lets you share one patient's record with family members or other caregivers you choose. Sharing is always started by you and is off until you invite someone.</p>
 <ul>
 <li><strong>Who can see it.</strong> You invite each person by the email address of their Apple ID. Only the people you invite can open the record; a forwarded link does not work for anyone else. To find the person, the address you type is sent to Apple's iCloud, not to us.</li>
-<li><strong>What they see.</strong> Everyone you invite sees the whole record of that patient, including medications, appointments, vitals, documents, insurance, and emergency contacts. Voice recordings stay on the device that made them and are not shared.</li>
+<li><strong>What they see.</strong> Everyone you invite sees the whole record of that patient, including medications, appointments, vitals, documents, insurance, emergency contacts, and the titles and transcripts of voice recordings. The audio of a recording stays on the device that recorded it and is not shared.</li>
 <li><strong>What they can do.</strong> You choose a role for each person: a Caregiver can add and edit; a Viewer can only look. You can change a role or remove a person at any time.</li>
 <li><strong>Where it is stored.</strong> The shared record stays in your iCloud account. Apple's iCloud sharing keeps a copy on each invited person's device so it works offline. The record never passes through our servers, because we have none.</li>
 <li><strong>Who did what.</strong> Each change is shown in the patient's Activity list with the name of the person who made it, taken from their iCloud name or the name they set in the App, so everyone in the Care Circle can see who added or changed something.</li>
