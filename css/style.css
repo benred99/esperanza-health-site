@@ -301,6 +301,57 @@ h1 {
   font-weight: 400;
 }
 
+.hero-note {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ── Details (privacy and practical notes) ── */
+
+.details {
+  padding: 80px 24px 40px;
+}
+
+.details-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.details h2 {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 28px);
+  color: var(--navy-900);
+  margin-bottom: 16px;
+}
+
+.details ul {
+  list-style: none;
+}
+
+.details li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.details li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green-500);
+}
+
 /* ── CTA ── */
 
 .cta {
@@ -325,6 +376,13 @@ h1 {
   color: var(--text-secondary);
   font-weight: 300;
   margin-bottom: 28px;
+}
+
+.cta .cta-disclaimer {
+  margin: 28px auto 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 400;
 }
 
 /* ── Footer ── */
